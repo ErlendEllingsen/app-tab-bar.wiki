@@ -55,13 +55,31 @@ tabbar.setActive(tab_home);
 #📖 Documentation
 
 ## AppTabBar.Tabbar
-### Constructor(nodeId) 
-*nodeId* is the ID of the empty HTML-dom-element you want to use with the tabbar.
+### Constructor(*nodeId, options*) 
+
+##### Params
+* `nodeId` The ID of the empty HTML-dom-element you want to use with the tabbar.
+* `options` Options to customize the tabbar.
+
+**options**
+
+The `options`-parameter should be inputed as an object, or not at all (to use default-settings).
+
+```Javascript
+{
+    button_height: 60, //height of the buttons
+    tab_selected_style: {
+        color: 'orange', 
+        background_color: 'black'
+    }
+}
+```
+
 
 **Example**
 
 ```Javascript
-var tabbar = new AppTabBar.Tabbar('tab_bar');
+var tabbar = new AppTabBar.Tabbar('tab_bar', {});
 ```
 
 ### Methods
