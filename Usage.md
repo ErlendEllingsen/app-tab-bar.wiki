@@ -1,6 +1,6 @@
 # 👽 app-tab-bar usage/documentation
-* [Quick Usage](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#quick-usage)
-* [Documentation](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#documentation)
+* [Quick Usage](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#%EF%B8%8Fquick-usage)
+* [Documentation](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#-documentation)
 
 app-tab-bar defines a global variable called `AppTabBar`.
 All of the contents of the **app-tab-bar**-system is located within the `AppTabBar` object.
