@@ -55,12 +55,61 @@ tabbar.setActive(tab_home);
 #📖 Documentation
 
 ## AppTabBar.Tabbar
-#### Constructor(nodeId) 
+### Constructor(nodeId) 
+*nodeId* is the ID of the empty HTML-dom-element you want to use with the tabbar.
 
+**Example**
+
+```Javascript
+var tabbar = new AppTabBar.Tabbar('tab_bar');
+```
 
 ### Methods
 
 
+#### .addTab(*name, icon, options*)
+Adds a new tab to the tabbar. Is not visible until `Tabbar.render` has been run.
 
-#### Tabbar.addTab(*name, icon, options*)
+##### Params
+* `name` Display-name/name of the tab.
+* `icon` Font-Awesome icon to display.
+* `options` Options for the tab. See below.
 
+**options**
+
+The `options`-parameter should be inputed as an object, or not at all (to use default-settings).
+
+```JSON
+{
+	click: {
+		preventDefault: false, //prevent default action on click event
+		callback: null //custom callback on click-event. Normally used with preventDefault
+	},
+	events: {
+		selected: function(){} //callback-function when tab is selected.
+	}
+}
+```
+
+
+##### Return
+Returns the id of the tab. Store this for later reference and manipulation of the tabs. (E.g. selecting the tab.
+
+##### Example
+
+```Javascript
+var tab = tabbar.addTab('home', 'fa-home', {
+	events: {
+		selected: function(){console.log('home selected!');}
+	}
+});
+```
+
+#### .removeTab(*tabId*)
+Removes the specified tab from the tabbar. The change is not visisble until `Tabbar.render` has been run.
+
+##### Params
+* `tabId` ID of the speicifed tab. Returne from addTab.
+
+##### Return
+`boolean` true/false.
