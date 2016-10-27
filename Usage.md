@@ -25,7 +25,7 @@ var tabbar = new Tabbar('tab_bar');
 ```
 **In your document-ready, setup tabbar.**
 
-👆🏽In this step, it is normal to add event listeners, this is specified in the `options`-parameter when [adding a new tab](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#tabbaraddtabname-icon-options).
+👆🏽In this step, it is normal to add event listeners, this is specified in the `options`-parameter when [adding a new tab](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#addtabname-icon-options).
 
 ```Javascript
 //Initialize the tabbar
@@ -79,7 +79,7 @@ Adds a new tab to the tabbar. Is not visible until `Tabbar.render` has been run.
 
 The `options`-parameter should be inputed as an object, or not at all (to use default-settings).
 
-```JSON
+```Javascript
 {
 	click: {
 		preventDefault: false, //prevent default action on click event
