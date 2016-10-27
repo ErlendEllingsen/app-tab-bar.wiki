@@ -6,7 +6,7 @@ app-tab-bar defines a global variable called `AppTabBar`.
 All of the contents of the **app-tab-bar**-system is located within the `AppTabBar` object.
 
 
-# Quick Usage
+# ⚡️Quick Usage
 **Reference the files.**
 
 Reference `tabbar.js` (or `tabbar.min.js`) and `tabbar.css` in your document.
@@ -52,7 +52,7 @@ tabbar.setActive(tab_home);
 ✅ You're ready to go! There are many things you can customize, including *looks and behaviour*. Look at the documentation below to get started.
 
 
-#Documentation
+#📖 Documentation
 
 ## AppTabBar.Tabbar
 #### Constructor(nodeId) 
@@ -63,3 +63,4 @@ tabbar.setActive(tab_home);
 
 
 #### Tabbar.addTab(*name, icon, options*)
+
