@@ -1,7 +1,12 @@
 # 👽 app-tab-bar usage/documentation
-All of the contents of the **app-tab-bar**-system 
+* [Quick Usage](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#quick-usage)
+* [Documentation](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#documentation)
 
-## Quick Usage
+app-tab-bar defines a global variable called `AppTabBar`.
+All of the contents of the **app-tab-bar**-system is located within the `AppTabBar` object.
+
+
+# Quick Usage
 **Reference the files.**
 
 Reference `tabbar.js` (or `tabbar.min.js`) and `tabbar.css` in your document.
@@ -16,7 +21,7 @@ Reference `tabbar.js` (or `tabbar.min.js`) and `tabbar.css` in your document.
 **Create a Tabbar-instance.**
 
 ```Javascript
-var tabbar = new Tabbar(id)
+var tabbar = new Tabbar('tab_bar');
 ```
 **In your document-ready, setup tabbar.**
 
@@ -24,10 +29,9 @@ var tabbar = new Tabbar(id)
 
 ```Javascript
 //Initialize the tabbar
-var tabbar = new AppTabBar.Tabbar('tab_bar');
-tabbar.init();
+tabbar.init(); 
 
-//Add tabs
+//Add tabs (with options)
 var tab_home = tabbar.addTab('Home', 'fa-home', {
     events: {
         selected: function(){
@@ -45,7 +49,10 @@ tabbar.render();
 tabbar.setActive(tab_home);
 ```
 
+✅ You're ready to go! There are many things you can customize, including *looks and behaviour*. Look at the documentation below to get started.
 
+
+#Documentation
 
 ## AppTabBar.Tabbar
 #### Constructor(nodeId) 
@@ -56,4 +63,3 @@ tabbar.setActive(tab_home);
 
 
 #### Tabbar.addTab(*name, icon, options*)
-
