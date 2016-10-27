@@ -124,5 +124,23 @@ var removeResult = tabbar.removeTab(tab);
 
 Programmatically select the specified tab from the tabbar.
 
+##### Params
+* `tabId` ID of the speicifed tab. Returne from addTab.
+
+##### Return
+`boolean` true/false.
+
+##### Example
+```Javascript
+var selectResult = tabbar.selectTab(tab);
+```
+
 #### .render()
-Renders the tabbar.
+Renders the tabbar. This is *often a prerequisite* for other functions. Should be run every time the tabbar has been altered (when tabs are added / removed).
+
+No params, no return
+
+##### Example
+```Javascript
+tabbar.render();
+```
