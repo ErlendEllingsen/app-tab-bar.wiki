@@ -68,7 +68,7 @@ var tabbar = new AppTabBar.Tabbar('tab_bar');
 
 
 #### .addTab(*name, icon, options*)
-Adds a new tab to the tabbar. Is not visible until `Tabbar.render` has been run.
+Adds a new tab to the tabbar. Is not visible until [`Tabbar.render`](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#render) has been run.
 
 ##### Params
 * `name` Display-name/name of the tab.
@@ -106,7 +106,7 @@ var tab = tabbar.addTab('home', 'fa-home', {
 ```
 
 #### .removeTab(*tabId*)
-Removes the specified tab from the tabbar. The change is not visisble until `Tabbar.render` has been run.
+Removes the specified tab from the tabbar. The change is not visisble until [`Tabbar.render`](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#render) has been run.
 
 ##### Params
 * `tabId` ID of the speicifed tab. Returne from addTab.
@@ -120,7 +120,7 @@ var removeResult = tabbar.removeTab(tab);
 ```
 
 #### .selectTab(*tabId*)
-⚠️ This must be run after the [tabbar has rendered]()! ⚠️
+⚠️ This must be run after the [tabbar has rendered](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#render)! ⚠️
 
 Programmatically select the specified tab from the tabbar.
 
