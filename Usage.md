@@ -113,3 +113,16 @@ Removes the specified tab from the tabbar. The change is not visisble until `Tab
 
 ##### Return
 `boolean` true/false.
+
+##### Example
+```Javascript
+var removeResult = tabbar.removeTab(tab);
+```
+
+#### .selectTab(*tabId*)
+⚠️ This must be run after the [tabbar has rendered]()! ⚠️
+
+Programmatically select the specified tab from the tabbar.
+
+#### .render()
+Renders the tabbar.
