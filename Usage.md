@@ -20,7 +20,7 @@ var tabbar = new Tabbar(id)
 ```
 **In your document-ready, setup tabbar.**
 
-👆🏽In this step, it is normal to add event listeners, this is specified in the `options`-parameter when [adding a new tab](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#preview).
+👆🏽In this step, it is normal to add event listeners, this is specified in the `options`-parameter when [adding a new tab](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#tabbaraddtabname-icon-options).
 
 ```Javascript
 //Initialize the tabbar
