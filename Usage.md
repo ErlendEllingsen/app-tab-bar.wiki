@@ -84,6 +84,12 @@ var tabbar = new AppTabBar.Tabbar('tab_bar', {});
 
 ### Methods
 
+#### .init()
+Initializes the tabbar and attaches the tabbar object to the HTML DOM-node. 
+
+**Example**
+
+`tabbar.init();`
 
 #### .addTab(*name, icon, options*)
 Adds a new tab to the tabbar. Is not visible until [`Tabbar.render`](https://github.com/ErlendEllingsen/app-tab-bar/wiki/Usage#render) has been run.
